@@ -90,6 +90,14 @@ To use Ripple from another project, add the same server to that project's MCP co
 
 ---
 
+## How it uses Relate
+
+**Mode: a single file.** Ripple keeps its graph in one persistent Relate store, [`store/ripple.rl`](store/ripple.rl), opened with `relate.connect("store/ripple.rl")` (see [`store.py`](src/ripple/store.py)). The file is committed, so you can inspect the saved graph without running anything.
+
+**Why a single file:** the graph is a build artifact of one repository, so one file is easy to commit, copy and hand to someone, and Relate runs inside the process: no server, no account. Writers (`ripple index`, `ripple demo`) open it read-write; every query command and the MCP server open it with `read_only=True`, so asking questions can never change the graph. Tests use Relate's in-memory mode for speed.
+
+Relate does the real work: every question is a Cypher query over the graph (variable-length `CALLS` traversals with `ANY SHORTEST`, aggregation over `BLAMED_TO`, existence checks across `EXERCISES`), and agents can run their own read-only Cypher through the MCP `cypher` tool.
+
 ## Why a graph
 
 A call graph, a coverage report and `git blame` each answer part of the question. The interesting answers live in the **connections between them**:
