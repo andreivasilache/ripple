@@ -1,0 +1,6 @@
+{
+  "author_name": "Bob",
+  "author_email": "bob@example.com",
+  "date": "2026-01-14T11:20:00+02:00",
+  "message": "Replace hard-coded SAVE10 with discount rules"
+}

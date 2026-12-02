@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "ripple": {
+      "type": "stdio",
+      "command": ".venv/bin/ripple",
+      "args": ["mcp"]
+    }
+  }
+}

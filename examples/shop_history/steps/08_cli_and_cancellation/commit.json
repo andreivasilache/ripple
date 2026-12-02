@@ -1,0 +1,6 @@
+{
+  "author_name": "Bob",
+  "author_email": "bob@example.com",
+  "date": "2026-11-05T17:30:00+02:00",
+  "message": "Add CLI entry point and order cancellation"
+}

@@ -1,0 +1,28 @@
+# Scratch output
+tmp/
+
+# Secrets
+.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+dist/
+build/
+
+# Scratch stores (the committed demo store lives in store/)
+*.rl
+!store/*.rl
+tmp/
+
+.DS_Store
+
+# Demo recordings (large; upload to YouTube instead)
+*.mov
+*.mp4
+
+# Local working notes (not part of the public repo)
+PLAN.md
