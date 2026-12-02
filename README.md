@@ -13,6 +13,8 @@ Everything runs locally: Relate is an embedded graph database (a library, no ser
 
 Built for the [Relate by Neo4j Hackathon](https://relate.devpost.com/) — theme *Context, Connected*.
 
+**Demo video (1.5 min):** https://www.youtube.com/watch?v=DZOcLVNHOnk
+
 ---
 
 ## Quick start (3 commands)
